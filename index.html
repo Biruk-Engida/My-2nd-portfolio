@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biruk Engida | Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #fff;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 25px;
+            font-weight: 500;
+        }
+
+        header a {
+            color: #fff;
+            text-decoration: none;
+            position: relative;
+        }
+
+        header a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            left: 0;
+            bottom: -5px;
+            background: #00f5ff;
+            transition: width 0.3s;
+        }
+
+        header a:hover::after {
+            width: 100%;
+        }
+
+        /* Main Section */
+        #home {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 10%;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+
+        .intro {
+            max-width: 500px;
+            animation: fadeInLeft 1.2s ease;
+        }
+
+        .intro h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+
+        .intro h2 {
+            font-size: 1.8rem;
+            color: #00f5ff;
+            margin-bottom: 20px;
+        }
+
+        .intro p {
+            opacity: 0.85;
+            line-height: 1.6;
+        }
+
+        /* Image Card */
+        .image-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            transition: transform 0.4s, box-shadow 0.4s;
+            animation: fadeInRight 1.2s ease;
+        }
+
+        .image-card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 30px 60px rgba(0, 245, 255, 0.4);
+        }
+
+        .image-card img {
+            border-radius: 15px;
+            width: 250px;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        /* Navigation Section */
+        nav {
+            margin: 60px auto;
+            max-width: 500px;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        nav h3 {
+            margin-bottom: 20px;
+            color: #00f5ff;
+        }
+
+        nav ul {
+            list-style: none;
+        }
+
+        nav li {
+            margin: 12px 0;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 30px;
+            display: inline-block;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        nav a:hover {
+            background: #00f5ff;
+            color: #000;
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            #home {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="intro">
+            <h1>Welcome to my portfolio</h1>
+            <h2>Biruk Engida</h2>
+            <p>
+                I am a passionate learner and aspiring professional, building skills
+                in technology and creativity. This portfolio showcases my journey,
+                growth, and dedication to excellence.
+            </p>
+        </div>
+
+        <div class="image-card">
+            <img src="photo_2024-06-23_22-41-25.jpg" alt="Biruk Engida">
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <section>
+        <nav>
+            <h3>Easy Navigation</h3>
+            <ul>
+                <li><a href="about.html">About Page</a></li>
+                <li><a href="contact.html">Contact Page</a></li>
+                <li><a href="https://www.aau.edu.et" target="_blank">My School</a></li>
+                <li><a href="https://www.freecodecamp.org" target="_blank">FreeCodeCamp</a></li>
+                <li><a href="project.html">My Projects</a></li>
+            </ul>
+        </nav>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Biruk Engida. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+
+

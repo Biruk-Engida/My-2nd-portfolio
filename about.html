@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Biruk Engida</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #fff;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 25px;
+        }
+
+        header a {
+            color: #fff;
+            text-decoration: none;
+            position: relative;
+            font-weight: 500;
+        }
+
+        header a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            left: 0;
+            bottom: -5px;
+            background: #00f5ff;
+            transition: width 0.3s;
+        }
+
+        header a:hover::after {
+            width: 100%;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 25px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+            animation: fadeIn 1.2s ease;
+        }
+
+        .container h1 {
+            text-align: center;
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+
+        .container h1 span {
+            color: #00f5ff;
+        }
+
+        .subtitle {
+            text-align: center;
+            opacity: 0.85;
+            margin-bottom: 40px;
+        }
+
+        /* About Text */
+        .about-text {
+            line-height: 1.8;
+            font-size: 1.05rem;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        /* Skills */
+        .skills {
+            margin-bottom: 50px;
+        }
+
+        .skills h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #00f5ff;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .skill {
+            padding: 12px 22px;
+            border-radius: 30px;
+            background: rgba(255, 255, 255, 0.12);
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .skill:hover {
+            transform: scale(1.1);
+            background: #00f5ff;
+            color: #000;
+        }
+
+        /* Timeline */
+        .timeline h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #00f5ff;
+        }
+
+        .timeline-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-left: 4px solid #00f5ff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .timeline-item:hover {
+            transform: translateX(10px);
+        }
+
+        .timeline-item h3 {
+            margin-bottom: 5px;
+        }
+
+        .timeline-item p {
+            opacity: 0.85;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                margin: 20px;
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+        <h1>About <span>Me</span></h1>
+        <p class="subtitle">Get to know who I am and what I do</p>
+
+        <div class="about-text">
+            <p>
+                My name is <strong>Biruk Engida</strong>. I am a motivated learner with a strong
+                interest in technology, creativity, and continuous self-improvement.
+                I enjoy building projects, learning new skills, and challenging myself
+                to grow both academically and personally.
+            </p>
+        </div>
+
+        <!-- Skills -->
+        <section class="skills">
+            <h2>My Skills</h2>
+            <div class="skill-list">
+                <div class="skill">HTML</div>
+                <div class="skill">CSS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Problem Solving</div>
+                <div class="skill">Creativity</div>
+                <div class="skill">Continuous Learning</div>
+            </div>
+        </section>
+
+        <!-- Timeline -->
+        <section class="timeline">
+            <h2>My Journey</h2>
+
+            <div class="timeline-item">
+                <h3>🌱 Learning Foundations</h3>
+                <p>Started learning web development and programming basics.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>🚀 Skill Development</h3>
+                <p>Built small projects, practiced consistently, and explored new tools.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>🎯 Future Goals</h3>
+                <p>Aiming to become a skilled professional and create meaningful digital solutions.</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Biruk Engida. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

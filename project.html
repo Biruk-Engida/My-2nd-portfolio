@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Biruk Engida</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif;}
+        body {min-height: 100vh; background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color: #fff;}
+        header {display: flex; justify-content: center; gap: 30px; padding: 25px;}
+        header a {color: #fff; text-decoration: none; position: relative; font-weight: 500;}
+        header a::after {content: ''; position: absolute; width: 0; height: 2px; left: 0; bottom: -5px; background: #00f5ff; transition: width 0.3s;}
+        header a:hover::after {width: 100%;}
+        .container {max-width: 1200px; margin: 60px auto; padding: 0 20px; animation: fadeIn 1.2s ease;}
+        .container h1 {text-align: center; font-size: 2.8rem; margin-bottom: 10px;}
+        .subtitle {text-align: center; opacity: 0.85; margin-bottom: 50px;}
+        .projects-grid {display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;}
+        .project-card {background: rgba(255,255,255,0.08); backdrop-filter: blur(10px); border-radius: 20px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.4); transition: transform 0.4s, box-shadow 0.4s;}
+        .project-card:hover {transform: translateY(-10px) scale(1.03); box-shadow: 0 30px 60px rgba(0,245,255,0.4);}
+        .project-card img {width: 100%; height: 180px; object-fit: cover;}
+        .project-content {padding: 20px;}
+        .project-content h3 {margin-bottom: 10px; color: #00f5ff;}
+        .project-content p {opacity: 0.85; margin-bottom: 15px;}
+        .project-content a {text-decoration: none; color: #fff; background: #00f5ff; padding: 8px 20px; border-radius: 25px; font-weight: 500; transition: transform 0.3s, box-shadow 0.3s;}
+        .project-content a:hover {transform: scale(1.05); box-shadow: 0 10px 25px rgba(0,245,255,0.4); color: #000;}
+        footer {text-align: center; padding: 20px; opacity: 0.7; font-size: 0.9rem;}
+        @keyframes fadeIn {from {opacity:0; transform:translateY(40px);} to {opacity:1; transform:translateY(0);}}
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</header>
+
+<div class="container">
+    <h1>My Projects</h1>
+    <p class="subtitle">All of these projects are responsive web designs inspired by movies and games</p>
+
+    <div class="projects-grid">
+        <!-- Project 1: Hunger Games -->
+        <div class="project-card">
+            <img src="hunger-games.jpg" alt="Hunger Games Fan Site">
+            <div class="project-content">
+                <h3>Hunger Games Fan Site</h3>
+                <p>A responsive website showcasing characters, districts, and trivia from the Hunger Games series.</p>
+                <a href="#">View Project</a>
+            </div>
+        </div>
+
+        <!-- Project 2: Minecraft Portal -->
+        <div class="project-card">
+            <img src="minecraft.jpg" alt="Minecraft Portal">
+            <div class="project-content">
+                <h3>Minecraft Portal</h3>
+                <p>A responsive game-themed landing page with pixel-art style inspired by Minecraft.</p>
+                <a href="#">View Project</a>
+            </div>
+        </div>
+
+        <!-- Project 3: Avengers Hub -->
+        <div class="project-card">
+            <img src="avengers.jpg" alt="Avengers Hub">
+            <div class="project-content">
+                <h3>Avengers Hub</h3>
+                <p>Responsive website displaying superheroes, movies, and fan content for Marvel fans.</p>
+                <a href="#">View Project</a>
+            </div>
+        </div>
+
+        <!-- Project 4: Fortnite Landing Page -->
+        <div class="project-card">
+            <img src="fortnite.jpg" alt="Fortnite Landing Page">
+            <div class="project-content">
+                <h3>Fortnite Landing Page</h3>
+                <p>A responsive landing page highlighting Fortnite seasons, skins, and events.</p>
+                <a href="#">View Project</a>
+            </div>
+        </div>
+
+        <!-- Project 5: Star Wars Wiki -->
+        <div class="project-card">
+            <img src="star-wars.jpg" alt="Star Wars Wiki">
+            <div class="project-content">
+                <h3>Star Wars Wiki</h3>
+                <p>A responsive fan wiki showcasing planets, characters, and starships from Star Wars.</p>
+                <a href="#">View Project</a>
+            </div>
+        </div>
+
+        <!-- Project 6: Zelda Fan Page -->
+        <div class="project-card">
+            <img src="zelda.jpg" alt="Zelda Fan Page">
+            <div class="project-content">
+                <h3>Zelda Fan Page</h3>
+                <p>A responsive website dedicated to The Legend of Zelda series with lore, characters, and games.</p>
+                <a href="#">View Project</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 Biruk Engida. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+
